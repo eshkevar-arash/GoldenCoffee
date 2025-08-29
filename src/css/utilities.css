@@ -1,0 +1,94 @@
+.container{
+    @apply relative mx-auto px-4 lg:px-[10px]
+}
+.desktop-header_item.active .desktop-header_link{
+    @apply text-orange-200
+}
+.desktop-header_item:not(.active):hover .desktop-header_link{
+    @apply text-orange-300; /* رنگ هاور */
+  }
+.desktop-header_subList li.active a{
+    @apply text-orange-200
+}
+.desktop-header_subList li:not(.active):hover a{
+    @apply text-orange-300
+}
+.DBasket-box.active,.user-wrapper.active .user-account__list{
+    @apply opacity-100 visible translate-y-0 blur-none
+}
+.user-wrapper.active .user-account{
+    @apply bg-orange-200/10;
+}
+.home{
+    /* background-image: url('../../public/images/headerBgDesktop.png');
+    background-position: center;
+    background-repeat: no-repeat; */
+}
+div:where(.swal2-container) div:where(.swal2-popup){
+    @apply !bg-cfff 
+}
+.swal2-title{
+    @apply !text-zinc-700 dark:!text-white !text-base !font-dana-medium;
+}
+#site-cover.fade{
+    @apply opacity-100 pointer-events-auto h-full
+}
+.mobile-menu.show{
+    @apply translate-x-0  pointer-events-auto;
+}
+.mobile-basket.show{
+   @apply translate-x-0  pointer-events-auto
+}
+.mobile-menu .list-top > li.active > a{
+    @apply text-orange-300 bg-orange-200/20
+}
+.mobile-menu .subList-top li.active > a{
+    @apply text-orange-400
+}
+.mobile-menu .subList-top li.active > a > span{
+    @apply opacity-100;
+}
+.mobile-menu-toggle-li.active > a > svg{
+    @apply rotate-180
+
+}
+.mobile-menu .list-bottom .mobile-menu-toggle-li.active > a{
+    @apply bg-orange-200/20 text-orange-300
+}
+#nextBtn,#prevBtn{
+    @apply !size-9 !rounded-full !bg-cfff hover:!bg-cd1d5db hover:!text-zinc-700 !transition-colors lg:!size-[44px] !text-c3f3f46  !font-bold !relative
+}
+#nextBtn::after,#prevBtn::after{
+    font-size: 14px !important;  
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+    -webkit-transform: translateY(-6px);
+    -moz-transform: translateY(-6px);
+    -ms-transform: translateY(-6px);
+    -o-transform: translateY(-6px);
+}
+}
+
+#btn-go-up, #btn-go-bottom {
+  animation: float 1.5s ease-in-out infinite;
+}
+
+#btn-go-up:hover, #btn-go-bottom:hover {
+  animation-play-state: paused;
+}
+
+
+@media screen and (min-width:1024px) {
+    .bg-site-image{
+        background-image: url('../images/body-bg.png'); background-position:top center;background-size: contain; background-repeat: no-repeat;
+    }
+    #nextBtn::after,#prevBtn::after{
+        font-size: 18px !important;   
+    }
+}

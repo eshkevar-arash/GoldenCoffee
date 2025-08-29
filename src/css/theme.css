@@ -1,0 +1,11 @@
+:root[data-theme = "light"]{
+    --cl-cfff: #fff; 
+    --cl-c3f3f46: #3f3f46; 
+    --cl-cd1d5db : #d1d5db;
+       
+}
+:root[data-theme = "dark"]{
+    --cl-cfff: #3F3F46;
+    --cl-c3f3f46: #fff; 
+    --cl-cd1d5db : #fff;
+}
